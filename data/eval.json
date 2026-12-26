@@ -1,0 +1,26 @@
+[
+ {
+ "question": "How can I clone production data quickly for staging?",
+ "expected_source": "neon.md"
+ },
+ {
+ "question": "Why is my first query slow after the database was idle?",
+ "expected_source": "neon.md"
+ },
+ {
+ "question": "Which operator gives cosine distance?",
+ "expected_source": "pgvector.md"
+ },
+ {
+ "question": "HNSW versus IVFFlat trade-offs",
+ "expected_source": "pgvector.md"
+ },
+ {
+ "question": "Why must a stdio server not print to stdout?",
+ "expected_source": "mcp.md"
+ },
+ {
+ "question": "What is the difference between tools and resources?",
+ "expected_source": "mcp.md"
+ }
+]
