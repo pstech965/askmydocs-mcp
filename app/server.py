@@ -19,7 +19,7 @@ log= logging.getLogger("neon-rag")
 
 
 #Set READ_ONLY=1 in production to hide the tools that change data.
-READ_ONLY = os.getenv("READA_ONLY", "0") == "1"
+READ_ONLY = os.getenv("READ_ONLY", "0") == "1"
 
 mcp = FastMCP(
     "neon-rag",

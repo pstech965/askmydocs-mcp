@@ -18,7 +18,7 @@ async def main() ->None:
             tools = (await session.list_tools()).tools
             print("Tools:", [t.name for t in tools])
             result = await session.call_tool(
-                "search_document", {"query": "what is MCP?", "top_k": 2}
+                "search_documents", {"query": "what is MCP?", "top_k": 2}
             )
             print (result.content[0].text[:500])
             
