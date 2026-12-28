@@ -114,6 +114,19 @@
   {
     "question": "How do I configure a Kubernetes cluster?",
     "expected_source": null
-  }
+  },
+
+  [
+  { "question": "What is the difference between an asset and a liability?", "expected_source": "RichDadPoorDad.pdf" },
+  { "question": "Why does the author say the rich don't work for money?", "expected_source": "RichDadPoorDad.pdf" },
+  { "question": "Who are Rich Dad and Poor Dad, and how did their views differ?", "expected_source": "RichDadPoorDad.pdf" },
+  { "question": "Why is financial literacy important?", "expected_source": "RichDadPoorDad.pdf" },
+  { "question": "Why does the author argue that your house is not an asset?", "expected_source": "RichDadPoorDad.pdf" },
+  { "question": "What is the rat race?", "expected_source": "RichDadPoorDad.pdf" },
+  { "question": "What does 'mind your own business' mean in the book?", "expected_source": "RichDadPoorDad.pdf" },
+  { "question": "How do the rich use corporations to reduce taxes?", "expected_source": "RichDadPoorDad.pdf" },
+  { "question": "How do fear and greed affect money decisions?", "expected_source": "RichDadPoorDad.pdf" },
+  { "question": "Why should you work to learn rather than work for money?", "expected_source": "RichDadPoorDad.pdf" }
+]
 
 ]
