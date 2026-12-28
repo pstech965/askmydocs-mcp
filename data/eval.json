@@ -22,5 +22,98 @@
  {
  "question": "What is the difference between tools and resources?",
  "expected_source": "mcp.md"
- }
+ },
+ {
+    "question": "What are the unconditioned stimulus and response in Pavlov's experiments?",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "How does operant conditioning differ from classical conditioning?",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "What are the three basic functions of memory?",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "Explain the Atkinson-Shiffrin model of memory.",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "How can classical and operant conditioning both contribute to OCD?",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "What happens during an action potential?",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "What are the stages of sleep?",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "Describe Maslow's hierarchy of needs.",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "What is the Five Factor Model of personality?",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "What is the difference between negative reinforcement and punishment?",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "Why did the dogs drool when they heard a bell?",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "How might sleep affect memory?",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "Why did Skinner use dogs to discover classical conditioning?",
+    "expected_source": "Psychology2e.pdf"
+  },
+  {
+    "question": "How can I clone production data quickly for staging?",
+    "expected_source": "neon.md"
+  },
+  {
+    "question": "Why is the first query slow after my database has been idle?",
+    "expected_source": "neon.md"
+  },
+  {
+    "question": "How can many short-lived clients share a few Postgres connections?",
+    "expected_source": "neon.md"
+  },
+  {
+    "question": "What can an MCP server expose to AI applications?",
+    "expected_source": "mcp.md"
+  },
+  {
+    "question": "Why must a stdio MCP server not print logs to stdout?",
+    "expected_source": "mcp.md"
+  },
+  {
+    "question": "Which MCP transport is used for remote servers?",
+    "expected_source": "mcp.md"
+  },
+  {
+    "question": "Which pgvector operator computes cosine distance?",
+    "expected_source": "pgvector.md"
+  },
+  {
+    "question": "Should I use an HNSW or IVFFlat index?",
+    "expected_source": "pgvector.md"
+  },
+  {
+    "question": "How can I improve recall of an HNSW search at query time?",
+    "expected_source": "pgvector.md"
+  },
+  {
+    "question": "How do I configure a Kubernetes cluster?",
+    "expected_source": null
+  }
+
 ]
