@@ -5,7 +5,9 @@ from mcp.client.streamable_http import streamablehttp_client
 
 load_dotenv()
 URL = os.getenv("MCP_URL", "http://127.0.0.1:8000/mcp")
-TOKEN = os.environ["MCP_AUTH_TOKEN"]
+# TOKEN = os.environ["MCP_AUTH_TOKEN"] #token is gone. For a server in open mode
+TOKEN = os.getenv("MCP_AUTH_TOKEN")
+headers = {"Authorization": f"Bearer {TOKEN}"} if TOKEN else {}
 
 async def main():
     headers = {"Authorization": f"Bearer {TOKEN}"}
